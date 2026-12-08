@@ -91,12 +91,12 @@ Die Seite ist für die Pixel-Schrift **Monocraft** gestaltet. Die Schrift ist ni
 
 ## Verwendete Medien
 
-| Datei | Verwendung | Quelle / Lizenz |
-|-------|------------|-----------------|
-| `audio/91476_Glorious_morning.mp3` | Hintergrundmusik | *bitte ergänzen* |
-| `img/dark-blue-vignette-wwxoqm0ysa81ukl6.jpg` | Seitenhintergrund | *bitte ergänzen* |
-| `img/linux.png` | Spielerfigur Linux | *bitte ergänzen* |
-| `img/macOS.png` | Spielerfigur MacOS | *bitte ergänzen* |
+| Datei | Verwendung | 
+|-------|------------|
+| `audio/91476_Glorious_morning.mp3` | Hintergrundmusik | 
+| `img/dark-blue-vignette-wwxoqm0ysa81ukl6.jpg` | Seitenhintergrund | 
+| `img/linux.png` | Spielerfigur Linux | 
+| `img/macOS.png` | Spielerfigur MacOS | 
 
 ## Eigene Arbeit und Vorgaben
 
